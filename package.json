@@ -1,0 +1,19 @@
+{
+  "name": "linkedin-ai-bot",
+  "version": "1.0.0",
+  "description": "AI-powered LinkedIn engagement bot that likes and comments on your feed using Claude",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "login": "node src/login.js",
+    "start": "node src/index.js",
+    "setup": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "1.52.0",
+    "@anthropic-ai/sdk": "0.39.0",
+    "dotenv": "16.4.7"
+  },
+  "keywords": ["linkedin", "automation", "ai", "bot", "engagement"],
+  "license": "MIT"
+}
