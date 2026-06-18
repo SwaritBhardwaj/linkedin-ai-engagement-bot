@@ -10,10 +10,17 @@
     "setup": "npx playwright install chromium"
   },
   "dependencies": {
-    "playwright": "1.52.0",
     "@anthropic-ai/sdk": "0.39.0",
-    "dotenv": "16.4.7"
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "16.4.7",
+    "playwright": "1.52.0"
   },
-  "keywords": ["linkedin", "automation", "ai", "bot", "engagement"],
+  "keywords": [
+    "linkedin",
+    "automation",
+    "ai",
+    "bot",
+    "engagement"
+  ],
   "license": "MIT"
 }
