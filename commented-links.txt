@@ -30,3 +30,19 @@ Comment: SKIP
 URL: https://www.linkedin.com/company/motion-so/posts/
 Comment: SKIP
 
+[2026-06-19T08:13:24.550Z] Mitalika Khosla
+URL: https://www.linkedin.com/in/mitalika-khosla-b6a498332/
+Comment: day 18 on the sde sheet challenge, that's awesome. n queens and sudoku solver for backtracking, smart to spend time on why choices fail.
+
+[2026-06-19T08:13:31.016Z] Sourabh Goyal 📿
+URL: https://www.linkedin.com/in/consultsourabh/
+Comment: wow, from 60 cigarettes to sharing insights like salt killing probiotics, amit jindal's journey sounds fascinating.
+
+[2026-06-19T08:13:38.967Z] Daniel Ling
+URL: https://www.linkedin.com/in/daniel-ling-designthinkersgroupdtv/
+Comment: that's such a good reminder, daniel. focusing on your circle of competence really brings clarity and confidence.
+
+[2026-06-19T08:13:53.645Z] Alok Jain
+URL: https://www.linkedin.com/in/sarvesh-chandra-mishra/
+Comment: that's such a great point, alok. the power of engineering at that tiny scale is truly mind-blowing.
+
